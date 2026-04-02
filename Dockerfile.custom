@@ -8,4 +8,5 @@ RUN comfy-node-install \
     comfyui-videohelpersuite \
     comfyui-frame-interpolation \
     comfyui_essentials \
-    comfyui-gimm-vfi
+    comfyui-gimm-vfi \
+    loadloramodelonlywithurl
